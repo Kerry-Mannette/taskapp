@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <title>TaskApp - keep it moving</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="TaskApp home">
+          <span class="brand-mark" aria-hidden="true">✓</span>
+          <span>TaskApp</span>
+        </a>
+        <span class="status"><span class="status-dot"></span> Your day, in order</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">A little more focus</p>
+        <h1 id="page-title">Make room for<br><span>what matters.</span></h1>
+        <p class="description">Capture the next thing. Check it off when it’s done. Keep moving.</p>
+      </section>
+
+      <section class="task-panel" aria-labelledby="tasks-heading">
+        <form id="task-form" class="task-form">
+          <label class="sr-only" for="task-title">Add a task</label>
+          <input id="task-title" name="title" type="text" maxlength="100" placeholder="What needs doing?" autocomplete="off" required>
+          <button type="submit">Add task <span aria-hidden="true">+</span></button>
+        </form>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+
+        <div class="list-heading">
+          <h2 id="tasks-heading">Your tasks</h2>
+          <span id="task-count" class="task-count">0 tasks</span>
+        </div>
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+        <p id="empty-state" class="empty-state">Nothing on the list yet. Add one small thing to get started.</p>
+      </section>
+
+      <footer>
+        <span>Small steps count.</span>
+        <a href="/health">Service status</a>
+      </footer>
+    </main>
+  </body>
+</html>
