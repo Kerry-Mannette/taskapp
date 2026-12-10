@@ -2,8 +2,10 @@ name: Test
 
 on:
   push:
-    branches: [main]
   pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -14,8 +16,5 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: taskapp/package-lock.json
       - run: npm ci
-        working-directory: taskapp
       - run: npm test
-        working-directory: taskapp
