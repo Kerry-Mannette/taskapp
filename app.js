@@ -12,7 +12,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/health', (req, res) => {
   res.json({
-    status: 'ok',
+    status: 'up',
     version,
     uptime: Math.round(process.uptime())
   });
